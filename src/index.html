@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Information Card</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+  <div class="w-full mt-8 flex flex-col items-center px-4">
+    <div class="max-w-sm w-full text-gray-600 space-y-5">
+      <div class="bg-white dark:bg-neutral-900 shadow p-4 py-6 sm:p-6 sm:rounded-lg">
+        <form id="userForm" class="dark:text-neutral-400 space-y-5">
+          <h1 class="text-xl font-bold text-center mb-5">User Information</h1>
+          <input id="name" type="text" placeholder="Name" required
+            class="w-full px-3 py-3 text-gray-500 bg-transparent outline-none border shadow-sm rounded-lg border-gray-200 sm:text-sm focus:border-teal-500 focus:ring-teal-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600" />
+          <input id="age" type="number" placeholder="Age" required
+            class="w-full px-3 py-3 text-gray-500 bg-transparent outline-none border shadow-sm rounded-lg border-gray-200 sm:text-sm focus:border-teal-500 focus:ring-teal-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600" />
+          <input id="email" type="email" placeholder="E-mail" required
+            class="w-full px-3 py-3 text-gray-500 bg-transparent outline-none border shadow-sm rounded-lg border-gray-200 sm:text-sm focus:border-teal-500 focus:ring-teal-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600" />
+          <input id="position" type="text" placeholder="Position" required
+            class="w-full px-3 py-3 text-gray-500 bg-transparent outline-none border shadow-sm rounded-lg border-gray-200 sm:text-sm focus:border-teal-500 focus:ring-teal-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600" />
+          <input id="myfile" type="file" accept="image/*" required
+            class="w-full text-gray-500 border border-gray-300 shadow-sm rounded-lg cursor-pointer file:bg-teal-600 file:text-white file:border-0 file:px-3 file:py-3 file:rounded-lg file:cursor-pointer hover:file:bg-teal-700 bg-transparent outline-none sm:text-sm focus:border-teal-500 focus:ring-teal-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600" />
+          <button type="submit"
+            class="w-full px-3 py-3 text-white bg-teal-600 hover:bg-teal-700 border border-gray-200 dark:border-teal-700 rounded-lg text-sm font-medium focus:ring-teal-500 focus:border-teal-500 transition disabled:opacity-50 disabled:pointer-events-none dark:bg-teal-600 dark:focus:ring-teal-600">
+            Submit
+          </button>
+        </form>
+      </div>
+      <div id="displayCard"
+        class="hidden bg-white shadow-lg rounded-lg p-6 flex flex-col items-center text-center space-y-3 dark:bg-neutral-900 dark:text-neutral-400">
+        <img id="cardImage" class="w-32 h-32 rounded-full shadow object-cover" alt="Profile" />
+        <h2 id="cardName" class="text-xl font-bold text-gray-800 dark:text-neutral-400"></h2>
+        <p id="cardAge" class="text-gray-600 dark:text-neutral-400"></p>
+        <p id="cardEmail" class="text-gray-600 dark:text-neutral-400"></p>
+        <p id="cardPosition" class="text-gray-600 dark:text-neutral-400"></p>
+      </div>
+    </div>
+  </div>
+  <script src="./script/script.js"></script>
+</body>
+</html>
